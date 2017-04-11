@@ -1,3 +1,10 @@
 # Welcome to the Exercise-Sensor wiki!
 
-Hello, glad you found this page here - unfortunately we are still updating all the info on here so bear with us a little while.
+This repository details how to use the raspberry pi along with a self-made PCB design to produce an exercise sensor.  
+The software produces three outputs:
+
+- Surface Skin Temperature
+- Pulse Sensing
+- Skin Moisture/Perspiration
+
+Details of the design, along with contact information, can be seen by viewing different pages on this Wiki (on the right hand side).
