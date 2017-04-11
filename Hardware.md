@@ -2,18 +2,14 @@ This page details the hardware of the PCB used in the project including a compon
 
 ## Circuit Diagram
 
-Below is a schematic of the PCB created using EAGLE. the GPIO pins for the raspberry pi are shown on the upper right of  
-the schematic.
+Below is a schematic of the PCB created using EAGLE. the GPIO pins for the raspberry pi are shown on the upper right of the schematic.
 
 ![PCB Schematic](http://imgur.com/ZyknJ3K.png)  
 
 As seen by the schematic, the 3.3v output was used to supply any component(s) which require a voltage source.
-The moisture and temperature sensor were created through the use of two voltage dividers with their respective output  
-voltages linked into separate channels of the ADC.  
-The pulse sensor, on the other hand, makes use of the LF353 - a component which consists of two Op-amps. One makes use of 
-the varying resistance which the LDR generates through exposure of light to change the gain of the amplifier in a non-inverting configuration. An input voltage for this Op-amp was set to ~0.4v through the use of a voltage divider.
-The output of this Op-amp (Output B) is then fed through a secondary Op-amp of the LF353 acting as a 50Hz notch filter.  
-This was used to reduce noise in order to more easily observe a pulse.
+The moisture and temperature sensor were created through the use of two voltage dividers with their respective output voltages linked into separate channels of the ADC.  
+The pulse sensor, on the other hand, makes use of the LF353 - a component which consists of two Op-amps. One makes use of the varying resistance which the LDR generates through exposure of light to change the gain of the amplifier in a non-inverting configuration. An input voltage for this Op-amp was set to ~0.4v through the use of a voltage divider.
+The output of this Op-amp (Output B) is then fed through a secondary Op-amp of the LF353 acting as a 50Hz notch filter. This was used to reduce noise in order to more easily observe a pulse.
 
 
 ## PCB Design
