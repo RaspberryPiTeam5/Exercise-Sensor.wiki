@@ -41,7 +41,7 @@ Top & Bottom Layer Combined
 1x 0.1uF Capacitor  
 2x 47nf  Capacitor  
 
-1x LF353N  
-1x MCP3008  
+1x LF353N  (Op-amp)
+1x MCP3008 (ADC) 
 
 Some Jumper Wires to connect the sensors to the PCB  
