@@ -33,19 +33,19 @@ Top & Bottom Layer Combined
 
 ## List of Components
 
-1x NSL 19M51 (LDR)
-1x HLMP-CM2H-130DD (Green LED)
-1x B57891M0333+000 (Thermistor)
-2x Male-Female Pi Jumper Wires (Moisture Sensor)
+1x NSL 19M51 (LDR)  
+1x HLMP-CM2H-130DD (Green LED)  
+1x B57891M0333+000 (Thermistor)  
+2x Male-Female Pi Jumper Wires (Moisture Sensor)  
 
-4x 68K Resistor
-3x 10K Resistor
-1x 30  Resistor
+4x 68K Resistor  
+3x 10K Resistor  
+1x 30  Resistor  
 
-1x 0.1uF Capacitor
-2x 47nf  Capacitor
+1x 0.1uF Capacitor  
+2x 47nf  Capacitor  
 
-1x LF353N
-1x MCP3008
+1x LF353N  
+1x MCP3008  
 
-Some Jumper Wires to connect the sensors to the PCB.
+Some Jumper Wires to connect the sensors to the PCB  
