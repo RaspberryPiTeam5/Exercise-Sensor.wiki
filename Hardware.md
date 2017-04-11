@@ -1,0 +1,1 @@
+enter hardware details for PCB + it being made for the pi (including pictures of the PCB from EAGLE (sch + brd), design, what's on the PCB, etc.).
