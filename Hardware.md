@@ -19,7 +19,7 @@ The following three images shows the locations of the components and how they ar
 ![Top Layer](http://imgur.com/0Ly4ctR.png)  
 Top Layer of the PCB
 
-![Bot Layer](http://i.imgur.com/MuibIw0.png) 
+![Bot Layer](http://i.imgur.com/MuibIw0.png)  
 Bottom Layer of the PCB
 
 
