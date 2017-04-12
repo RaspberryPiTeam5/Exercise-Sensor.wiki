@@ -11,7 +11,7 @@ For this to work the use of a number of source and header files were made and ar
 
 **window.h**- Declaring the QT4 and QWT plots,curves, buttons and knobs to be used. Variables are declared in this file which is used in the window.cpp file.
 
-**window.cpp**- this file makes the QT4 and QWT plots, curves, buttons and knobs. The ADC data is transferred to this file and uses the memove() function to plot on curves. 
+**window.cpp**- this file makes the QT4 and QWT plots, curves, buttons and knobs. The ADC data is transferred to this file and uses the memmove() function to plot on curves. 
 
 **Exercise.pro**- this file sets up the sources and headers to be used and ensures the correct QT library is used.
 
