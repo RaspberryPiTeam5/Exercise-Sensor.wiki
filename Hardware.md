@@ -16,11 +16,12 @@ The output of this Op-amp (Output B) is then fed through a secondary Op-amp of t
 
 The following three images shows the locations of the components and how they are connected on the PCB.
 
-![Top Layer](http://i.imgur.com/MuibIw0.png)
+![Top Layer](http://imgur.com/0Ly4ctR.png)  
 Top Layer of the PCB
 
-![Bottom Layer](http://imgur.com/0Ly4ctR.png)  
+![Bot Layer](http://i.imgur.com/MuibIw0.png) 
 Bottom Layer of the PCB
+
 
 
 ![Top & Bottom Layer combined](http://imgur.com/yiZJlA6.png)  
