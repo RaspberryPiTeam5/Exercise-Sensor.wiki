@@ -3,17 +3,17 @@ For this to work the use of a number of source and header files were made and ar
 
 ## Files in the Repository
 
-ADCreader.cpp- this reads the analogue data and converts it into digital data. The use of three channels is shown in  this file and the data is converted to temperature, miliVolts  and percentage change of voltage for the respective channels.
+**ADCreader.cpp**- this reads the analogue data and converts it into digital data. The use of three channels is shown in  this file and the data is converted to temperature, miliVolts  and percentage change of voltage for the respective channels.
 
-ADCreader.h- declares the output values to be used in the window.cpp file.
+**ADCreader.h**- declares the output values to be used in the window.cpp file.
 
-main.cpp- provides a separate thread and uses a timer of 10ms which is used in the QTimerEvent in the window.cpp file.
+**main.cpp**- provides a separate thread and uses a timer of 10ms which is used in the QTimerEvent in the window.cpp file.
 
-window.h- Declaring the QT4 and QWT plots,curves, buttons and knobs to be used. Variables are declared in this file which is used in the window.cpp file.
+**window.h**- Declaring the QT4 and QWT plots,curves, buttons and knobs to be used. Variables are declared in this file which is used in the window.cpp file.
 
-window.cpp- this file makes the QT4 and QWT plots, curves, buttons and knobs. The ADC data is transferred to this file and uses the memove() function to plot on curves. 
+**window.cpp**- this file makes the QT4 and QWT plots, curves, buttons and knobs. The ADC data is transferred to this file and uses the memove() function to plot on curves. 
 
-Exercise.pro- this file sets up the sources and headers to be used and ensures the correct QT library is used.
+**Exercise.pro**- this file sets up the sources and headers to be used and ensures the correct QT library is used.
 
 mcp3008Spi.cpp and mcp3008Spi.h is provided by this link:  
 https://github.com/halherta/RaspberryPi-mcp3008Spi   
