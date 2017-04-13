@@ -26,8 +26,13 @@ Comments are introduced throughout the files in the repository to guide the user
 The following installations are required for this project to work:
 
 **qt4-dev-tools**
+
 **libqt4-dev**
+
 **libqwt-dev**
+
 **xorg**
+
 **xinit**
-**Emacs (or any other text editor you may prefer)**
+
+**Emacs** (or any other text editor you may prefer)
