@@ -20,3 +20,14 @@ https://github.com/halherta/RaspberryPi-mcp3008Spi
 Both are required  in order for the ADCreader to work.
 
 Comments are introduced throughout the files in the repository to guide the user in the understanding of the code.
+
+## Required installations
+
+The following installations are required for this project to work:
+
+qt4-dev-tools
+libqt4-dev
+libqwt-dev
+Xorg
+Xinit
+Emacs (or any other text editor you may prefer)
