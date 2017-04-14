@@ -72,23 +72,23 @@ Both are required because the ADCreader.cpp file uses the functions from these f
 Installation of the following packages can be done by sudo apt-get install "package name".
 The following installations were used for this project:
 
-**qt4-dev-tools**
+**• qt4-dev-tools**
 
-**libqt4-dev**
+**• libqt4-dev**
 
-**libqwt-dev**
+**• libqwt-dev**
 
-**xorg**
+**• xorg**
 
-**Emacs** (or any other text editor you may prefer)
+**• emacs** (or any other text editor you may prefer)
 
-**git-all**
+**• git-all**
 
 ## Running the software
 
 **Firstly**, git clone the repository onto the Raspberry pi by doing the following:
 
-  -git clone https://github.com/RaspberryPiTeam5/Exercise-Sensor
+  • git clone https://github.com/RaspberryPiTeam5/Exercise-Sensor
 
 
 **Secondly**, make sure you are in the Exercise-Sensor directory. You can change path of directory through the use of the "cd". You can use "ls" to identify the files in your current directory. Make sure you see the files identified in the "files in the directory" section of this Wiki page.
@@ -96,13 +96,13 @@ The following installations were used for this project:
 
 **Thirdly**, build the files by using the following commands separately:
 
-   -qmake 
+   • qmake 
 
-   -make (note this may take up to half a minute, be patient!!)
+   • make (note this may take up to half a minute, be patient!!)
 
 
 **Finally**, run the project by doing the following command:
 
-  -sudo startx ./Exercise
+  • sudo startx ./Exercise
 
 If you are successful, you will see the GUI setup identified in the pictures from this Wiki. Make sure you are connected to a monitor or television that will represent this.
