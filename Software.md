@@ -39,6 +39,10 @@ The data from the three channels is taken by Data0(), Data1() and Data2() and th
 
 **window.cpp**- This file creates the QT4 and QWT plots, curves, buttons and knobs. The GUI incorporates three plots corresponding to the three channels in use with the ADCreader. Each plot has atleast one curve associated to it, however, the temperature sensor (channel 0) has two pushbuttons that creates a line at 0°C or at 34°C (skin temperature). This data allows comparison with the individuals current skin temperature to the normal temperatures. The moisture sensor (channel 2) provides its own pair of pushbuttons that provide 0% or 100% humidity. This lets the user see how much perspiration the individual is going through after their exercise. Finally, a gain knob for the pulse sensor (channel 1) allows the user to increase the size of the pulse.
 This file also communicates with the main.cpp file through the QTimerEvent. The event runs every 10ms and adds a data point from the Data0(), Data1() and Data2() into a buffer. The Memmove() function is used to shift the old data down one memory location, allowing a new data point to be added.  
+The GUI is shown in the following two images:
+
+!GUI (C:\Users\Roheel Arshad\Downloads\17967976_10155067541136101_728495193_o.jpg)
+  Three graph GUI
 
 **Exercise.pro**- this file sets up the sources and headers to be used and ensures the correct QT library is used. This creates the makefile by the use of the commands "qmake" and "make".
 
