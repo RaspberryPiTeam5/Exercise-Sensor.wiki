@@ -85,23 +85,23 @@ The following installations were used for this project:
 
 ## Running the software
 
-Firstly, git clone the repository onto the Raspberry pi by doing the following:
+**Firstly**, git clone the repository onto the Raspberry pi by doing the following:
 
-  **git clone https://github.com/RaspberryPiTeam5/Exercise-Sensor**
-
-
-Secondly, make sure you are in the Exercise-Sensor directory. You can change path of directory through the use of the "cd". You can use "ls" to identify the files in your current directory. Make sure you see the files identified in the "files in the directory" section of this Wiki page.
+  -git clone https://github.com/RaspberryPiTeam5/Exercise-Sensor**
 
 
-Thirdly, build the files by using the following commands separately:
-
-   **qmake** 
-
-   **make** (note this may take up to half a minute, be patient!!)
+**Secondly**, make sure you are in the Exercise-Sensor directory. You can change path of directory through the use of the "cd". You can use "ls" to identify the files in your current directory. Make sure you see the files identified in the "files in the directory" section of this Wiki page.
 
 
-Finally, run the project by doing the following command:
+**Thirdly**, build the files by using the following commands separately:
 
-  **startx ./Exercise**
+   -qmake 
+
+   -make (note this may take up to half a minute, be patient!!)
+
+
+**Finally**, run the project by doing the following command:
+
+  -startx ./Exercise
 
 If you are successful, you will see the GUI setup identified in the pictures from this Wiki. Make sure you are connected to monitor or television that will represent this.
