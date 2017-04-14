@@ -41,7 +41,7 @@ The data from the three channels is taken by Data0(), Data1() and Data2() and th
 This file also communicates with the main.cpp file through the QTimerEvent. The event runs every 10ms and adds a data point from the Data0(), Data1() and Data2() into a buffer. The Memmove() function is used to shift the old data down one memory location, allowing a new data point to be added.  
 The GUI is shown in the following two images:
 
-!GUI (C:\Users\Roheel Arshad\Downloads\17967976_10155067541136101_728495193_o.jpg)
+!GUI (http://imgur.com/C:\Users\Roheel Arshad\Downloads\17967976_10155067541136101_728495193_o.png)
   Three graph GUI
 
 **Exercise.pro**- this file sets up the sources and headers to be used and ensures the correct QT library is used. This creates the makefile by the use of the commands "qmake" and "make".
