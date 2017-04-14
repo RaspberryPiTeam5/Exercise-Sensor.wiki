@@ -87,15 +87,18 @@ The following installations were used for this project:
 
 Firstly, git clone the repository onto the Raspberry pi by doing the following:
 
-  - git clone https://github.com/RaspberryPiTeam5/Exercise-Sensor
+  **git clone https://github.com/RaspberryPiTeam5/Exercise-Sensor**
+
 
 Secondly, make sure you are in the Exercise-Sensor directory. You can change path of directory through the use of the "cd". You can use "ls" to identify the files in your current directory. Make sure you see the files identified in the "files in the directory" section of this Wiki page.
+
 
 Thirdly, build the files by using the following commands separately:
 
    **qmake** 
 
    **make** (note this may take up to half a minute, be patient!!)
+
 
 Finally, run the project by doing the following command:
 
