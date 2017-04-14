@@ -10,27 +10,27 @@ This reads the analogue data and converts it into digital data. The use of three
 
  **Channel 0** is converted to temperature(°C) by:
 
-• **voltage0** = (a2dVal0*3.3)/float(1023)
+• voltage0 = (a2dVal0*3.3)/float(1023)
 
       -Changing digital data to voltage (using the 3.3v pin)
 
-• **Resistance** = -(voltage0*33000)/(voltage0-3.3) 
+• Resistance = -(voltage0*33000)/(voltage0-3.3) 
 
       - Changing the voltage to resistance (based on the thermistor in use)
 
-• **output0** =(((2.8671e-8)Resistance*Resistance)-((2.2881e-3)*Resistance)+float(70.274)) 
+• output0 =(((2.8671e-8)Resistance*Resistance)-((2.2881e-3)*Resistance)+float(70.274)) 
 
       - Uses the calculated resistance and incorporates a formula that calculates temperature based on the thermistor in use.
 
 **Channel 1** is converted to miliVolts by the following:
 
-•**output1** =((a2dVal1*3.3)/float(1023))*1000 
+•output1 =((a2dVal1*3.3)/float(1023))*1000 
 
       - Changing digital data to mV (using the 3.3v pin)
 
 **Channel 2** is converted to a percentage voltage change:
 
-• **output2** = (-1*(voltage2-3.3)/3.3)*100 
+• output2 = (-1*(voltage2-3.3)/3.3)*100 
 
      - Simply converts the current voltage to a percentage of the maximum (3.3V). The negative is used to enable 0% to be dry and 100% to be very moist (sweaty).
 
@@ -88,7 +88,7 @@ The following installations were used for this project:
 
 **Firstly**, git clone the repository onto the Raspberry pi by doing the following:
 
-  -git clone https://github.com/RaspberryPiTeam5/Exercise-Sensor**
+  -git clone https://github.com/RaspberryPiTeam5/Exercise-Sensor
 
 
 **Secondly**, make sure you are in the Exercise-Sensor directory. You can change path of directory through the use of the "cd". You can use "ls" to identify the files in your current directory. Make sure you see the files identified in the "files in the directory" section of this Wiki page.
