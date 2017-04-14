@@ -13,7 +13,7 @@ For this to work the use of a number of source and header files were made and ar
 
       - Changing the voltage to resistance (based on the thermistor in use)
 
-• output0=(((2.8671e-8)*Resistance*Resistance)-((2.2881e-3)*Resistance)+float(70.274)) 
+• output0=(((2.8671e-8)Resistance*Resistance)-((2.2881e-3)*Resistance)+float(70.274)) 
 
       - Uses the calculated resistance and incorporates a formula that calculates temperature based on the thermistor in use.
 
