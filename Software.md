@@ -3,7 +3,7 @@ For this to work the use of a number of source and header files were made and ar
 
 ## Files in the Repository
 
-**ADCreader.cpp**- this reads the analogue data and converts it into digital data. The use of three channels is shown in  this file and channel 1 is converted to temperature(°C) by:
+### **ADCreader.cpp**- this reads the analogue data and converts it into digital data. The use of three channels is shown in  this file and channel 1 is converted to temperature(°C) by:
 
 • voltage0 = (a2dVal0*3.3)/float(1023)
 
@@ -31,13 +31,17 @@ Channel 3 is converted to a percentage voltage change:
 
 The data from the three channels is taken by Data0(), Data1() and Data2() and the numbers correspond to the channel in use. 
 
-**ADCreader.h**-  Data0(), Data1() and Data0() outputs are declared in this file and are extracted for use in the window.cpp file. 
+### ADCreader.h
+ Data0(), Data1() and Data0() outputs are declared in this file and are extracted for use in the window.cpp file. 
 
-**main.cpp**- provides a separate thread and uses a timer of 10ms which is used in the QTimerEvent in the window.cpp file.
+### main.cpp
+ provides a separate thread and uses a timer of 10ms which is used in the QTimerEvent in the window.cpp file.
 
-**window.h**- Sets up the QT4 and QWT plots, curves, pushbuttons and knobs to be used with the GUI setup. The file contains variables that will be used for the pushbuttons in the window.cpp file. 
+### window.h
+ Sets up the QT4 and QWT plots, curves, pushbuttons and knobs to be used with the GUI setup. The file contains variables that will be used for the pushbuttons in the window.cpp file. 
 
-**window.cpp**- This file creates the QT4 and QWT plots, curves, buttons and knobs. The GUI incorporates three plots corresponding to the three channels in use with the ADCreader. Each plot has atleast one curve associated to it, however, the temperature sensor (channel 0) has two pushbuttons that creates a line at 0°C or at 34°C (skin temperature). This data allows comparison with the individuals current skin temperature to the normal temperatures. The moisture sensor (channel 2) provides its own pair of pushbuttons that provide 0% or 100% humidity. This lets the user see how much perspiration the individual is going through after their exercise. Finally, a gain knob for the pulse sensor (channel 1) allows the user to increase the size of the pulse.
+### window.cpp
+This file creates the QT4 and QWT plots, curves, buttons and knobs. The GUI incorporates three plots corresponding to the three channels in use with the ADCreader. Each plot has atleast one curve associated to it, however, the temperature sensor (channel 0) has two pushbuttons that creates a line at 0°C or at 34°C (skin temperature). This data allows comparison with the individuals current skin temperature to the normal temperatures. The moisture sensor (channel 2) provides its own pair of pushbuttons that provide 0% or 100% humidity. This lets the user see how much perspiration the individual is going through after their exercise. Finally, a gain knob for the pulse sensor (channel 1) allows the user to increase the size of the pulse.
 This file also communicates with the main.cpp file through the QTimerEvent. The event runs every 10ms and adds a data point from the Data0(), Data1() and Data2() into a buffer. The Memmove() function is used to shift the old data down one memory location, allowing a new data point to be added.
   
 The GUI is shown in the following two images:
@@ -49,9 +53,11 @@ The GUI is shown in the following two images:
 This graph shows the four push buttons beside their respective plots (top and bottom) and the gain knob for the middle plot
 
 
-**Exercise.pro**- this file sets up the sources and headers to be used and ensures the correct QT library is used. This creates the makefile by the use of the commands "qmake" and "make".
+### Exercise.pro
+ This file sets up the sources and headers to be used and ensures the correct QT library is used. This creates the makefile by the use of the commands "qmake" and "make".
 
-mcp3008Spi.cpp and mcp3008Spi.h are provided by this link:  
+###mcp3008Spi.cpp and mcp3008Spi.h 
+provided by the following link:  
 https://github.com/halherta/RaspberryPi-mcp3008Spi   
 Both are required because the ADCreader.cpp file uses the functions from these files to communicate with the raspberry pi.
 
@@ -80,7 +86,7 @@ Firstly, git clone the repository onto the Raspberry pi by doing the following:
 
   - git clone https://github.com/RaspberryPiTeam5/Exercise-Sensor
 
-Secondly, make sure you are in the Exercise-Sensor directory. You can change path of directory through the use of the "cd". You can use "ls" to identify the files in your current directory. Make sure you see the files identified in the "files in the directory" section of this page (in bold).
+Secondly, make sure you are in the Exercise-Sensor directory. You can change path of directory through the use of the "cd". You can use "ls" to identify the files in your current directory. Make sure you see the files identified in the "files in the directory" section of this Wiki page.
 
 Thirdly, build the files by using the following commands separately:
 
