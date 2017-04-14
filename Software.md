@@ -104,4 +104,4 @@ The following installations were used for this project:
 
   -sudo startx ./Exercise
 
-If you are successful, you will see the GUI setup identified in the pictures from this Wiki. Make sure you are connected to monitor or television that will represent this.
+If you are successful, you will see the GUI setup identified in the pictures from this Wiki. Make sure you are connected to a monitor or television that will represent this.
