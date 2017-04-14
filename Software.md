@@ -4,7 +4,9 @@ For this to work the use of a number of source and header files were made and ar
 ## Files in the Repository
 
 ### ADCreader.cpp 
-This reads the analogue data and converts it into digital data. The use of three channels is shown in  this file and channel 1 is converted to temperature(°C) by:
+This reads the analogue data and converts it into digital data. The use of three channels is shown in this file. 
+
+ **Channel 0** is converted to temperature(°C) by:
 
 • **voltage0** = (a2dVal0*3.3)/float(1023)
 
@@ -18,13 +20,13 @@ This reads the analogue data and converts it into digital data. The use of three
 
       - Uses the calculated resistance and incorporates a formula that calculates temperature based on the thermistor in use.
 
-Channel 2 is converted to miliVolts by the following:
+**Channel 1** is converted to miliVolts by the following:
 
 •**output1** =((a2dVal1*3.3)/float(1023))*1000 
 
       - Changing digital data to mV (using the 3.3v pin)
 
-Channel 3 is converted to a percentage voltage change:
+**Channel 2** is converted to a percentage voltage change:
 
 • **output2** = (-1*(voltage2-3.3)/3.3)*100 
 
@@ -97,6 +99,6 @@ Thirdly, build the files by using the following commands separately:
 
 Finally, run the project by doing the following command:
 
-  -startx ./Exercise
+  **startx ./Exercise**
 
 If you are successful, you will see the GUI setup identified in the pictures from this Wiki. Make sure you are connected to monitor or television that will represent this.
