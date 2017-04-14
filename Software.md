@@ -3,6 +3,8 @@ For this to work the use of a number of source and header files were made and ar
 
 ## Files in the Repository
 
+This section provides a brief overview of the files provided by the https://github.com/RaspberryPiTeam5/Exercise-Sensor repository. The files have been commented separately to assist in the understanding of each file.
+ 
 ### ADCreader.cpp 
 This reads the analogue data and converts it into digital data. The use of three channels is shown in this file. 
 
@@ -64,7 +66,6 @@ provided by the following link:
 https://github.com/halherta/RaspberryPi-mcp3008Spi   
 Both are required because the ADCreader.cpp file uses the functions from these files to communicate with the raspberry pi.
 
-Comments are introduced throughout the files in the repository to guide the user further in the understanding of the code.
 
 ## Required installations
 
