@@ -45,7 +45,7 @@ The GUI is shown in the following two images:
 ![Three graphs](http://imgur.com/cUe5fZJ.png)
   Three graph GUI representation
 
-![buttons](http://imgur.com/reWkQVN.png
+![buttons](http://imgur.com/reWkQVN.png)
    
 This graph shows the four push buttons beside their respective plots (top and bottom) and the gain knob for the middle plot
 
