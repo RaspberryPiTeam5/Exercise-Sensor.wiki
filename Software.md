@@ -93,7 +93,7 @@ Secondly, make sure you are in the Exercise-Sensor directory. You can change pat
 
 Thirdly, build the files by using the following commands separately:
 
-   **qmake 
+   **qmake** 
 
    **make** (note this may take up to half a minute, be patient!!)
 
