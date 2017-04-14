@@ -102,6 +102,6 @@ The following installations were used for this project:
 
 **Finally**, run the project by doing the following command:
 
-  -startx ./Exercise
+  -sudo startx ./Exercise
 
 If you are successful, you will see the GUI setup identified in the pictures from this Wiki. Make sure you are connected to monitor or television that will represent this.
