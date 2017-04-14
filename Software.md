@@ -5,19 +5,24 @@ For this to work the use of a number of source and header files were made and ar
 
 **ADCreader.cpp**- this reads the analogue data and converts it into digital data. The use of three channels is shown in  this file and channel 1 is converted to temperature(°C) by:
 
-• voltage0 = (a2dVal0*3.3)/float(1023)- Changing digital data to voltage (using the 3.3v pin)
+• voltage0 = (a2dVal0*3.3)/float(1023)
+   -Changing digital data to voltage (using the 3.3v pin)
 
-• Resistance= -(voltage0*33000)/(voltage0-3.3) - Changing the voltage to resistance (based on the thermistor in use)
+• Resistance= -(voltage0*33000)/(voltage0-3.3) 
+      - Changing the voltage to resistance (based on the thermistor in use)
 
-• output0=(((2.8671e-8)*Resistance*Resistance)-((2.2881e-3)*Resistance)+float(70.274)) - Uses the calculated resistance and incorporates a formula that calculates temperature based on the thermistor in use.
+• output0=(((2.8671e-8)*Resistance*Resistance)-((2.2881e-3)*Resistance)+float(70.274)) 
+    - Uses the calculated resistance and incorporates a formula that calculates temperature based on the thermistor in use.
 
 Channel 2 is converted to miliVolts by the following:
 
-•voltage1 =((a2dVal1*3.3)/float(1023))*1000 - Changing digital data to mV (using the 3.3v pin)
+•voltage1 =((a2dVal1*3.3)/float(1023))*1000 
+    - Changing digital data to mV (using the 3.3v pin)
 
 Channel 3 is converted to a percentage voltage change:
 
-• output2 = (-1*(voltage2-3.3)/3.3)*100 - Simply converts the current voltage to a percentage of the maximum (3.3V). The negative is used to enable 0% to be dry and 100% to be very moist (sweaty).
+• output2 = (-1*(voltage2-3.3)/3.3)*100 
+    - Simply converts the current voltage to a percentage of the maximum (3.3V). The negative is used to enable 0% to be dry and 100% to be very moist (sweaty).
 
 The data from the three channels is taken by Data0(), Data1() and Data2() and the numbers correspond to the channel in use. 
 
