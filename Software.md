@@ -3,7 +3,8 @@ For this to work the use of a number of source and header files were made and ar
 
 ## Files in the Repository
 
-### **ADCreader.cpp**- this reads the analogue data and converts it into digital data. The use of three channels is shown in  this file and channel 1 is converted to temperature(°C) by:
+### ADCreader.cpp 
+This reads the analogue data and converts it into digital data. The use of three channels is shown in  this file and channel 1 is converted to temperature(°C) by:
 
 • voltage0 = (a2dVal0*3.3)/float(1023)
 
