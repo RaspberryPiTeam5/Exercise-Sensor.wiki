@@ -59,7 +59,7 @@ This graph shows the four push buttons beside their respective plots (top and bo
 ### Exercise.pro
  This file sets up the sources and headers to be used and ensures the correct QT library is used. This creates the makefile by the use of the commands "qmake" and "make".
 
-###mcp3008Spi.cpp and mcp3008Spi.h 
+### mcp3008Spi.cpp and mcp3008Spi.h 
 provided by the following link:  
 https://github.com/halherta/RaspberryPi-mcp3008Spi   
 Both are required because the ADCreader.cpp file uses the functions from these files to communicate with the raspberry pi.
