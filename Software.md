@@ -46,8 +46,8 @@ The GUI is shown in the following two images:
   Three graph GUI representation
 
 ![buttons](http://imgur.com/reWkQVN.png)
-   
 This graph shows the four push buttons beside their respective plots (top and bottom) and the gain knob for the middle plot
+
 
 **Exercise.pro**- this file sets up the sources and headers to be used and ensures the correct QT library is used. This creates the makefile by the use of the commands "qmake" and "make".
 
