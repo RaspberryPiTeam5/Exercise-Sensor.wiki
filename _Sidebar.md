@@ -1,6 +1,6 @@
 **Exercise-Sensor Wiki**
 
-* [home](https://github.com/RaspberryPiTeam5/Exercise-Sensor/wiki)
+* [Home](https://github.com/RaspberryPiTeam5/Exercise-Sensor/wiki)
 * [Hardware](https://github.com/RaspberryPiTeam5/Exercise-Sensor/wiki/Hardware)
 * [Software](https://github.com/RaspberryPiTeam5/Exercise-Sensor/wiki/Software)
 * [Results](https://github.com/RaspberryPiTeam5/Exercise-Sensor/wiki/Results)
