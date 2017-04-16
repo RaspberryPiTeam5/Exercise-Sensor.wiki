@@ -1,1 +1,1 @@
-In progression
+[![Exercise Sensor using a Raspberry Pi](https://lh5.ggpht.com/jZ8XCjpCQWWZ5GLhbjRAufsw3JXePHUJVfEvMH3D055ghq0dyiSP3YxfSc_czPhtCLSO=w300)](https://www.youtube.com/watch?v=VOP9EoUEzmI&feature=youtu.be "Exercise Sensor using a Raspberry Pi")
