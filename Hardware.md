@@ -49,7 +49,7 @@ Picture of the PCB used
 
 ## List of Components
 
-1x NSL 19M51 (LDR)  
+1x NSL 19M51 (LDR - Light Dependent Resistor)  
 1x HLMP-CM2H-130DD (Green LED)  
 1x B57891M0333+000 (Thermistor)  
 2x Male-Female Pi Jumper Wires (Moisture Sensor)  
@@ -58,10 +58,10 @@ Picture of the PCB used
 3x 10K Resistor  
 1x 30  Resistor  
 
-1x 0.1uF Capacitor  
+1x 0.1uF Capacitor (Bypass Capacitor)  
 2x 47nf  Capacitor  
 
 1x LF353N  (Op-amp)  
 1x MCP3008 (ADC) 
 
-Some Jumper Wires to connect the sensors to the PCB  
+Some Male-Male Jumper Wires to connect the sensors to the PCB  
