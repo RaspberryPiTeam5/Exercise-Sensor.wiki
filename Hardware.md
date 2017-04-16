@@ -28,7 +28,7 @@ Figure 2 - Non-Inverting Amplifier
 Figure 3 - 50Hz Notch Filter using a non-Inverting Op-amp configuration
 
 
-Both Figure 2 and Figure 3 are illustrated in the top schematic as the B portion and A portion of the LF353 component.
+Both Figure 2 and Figure 3 are illustrated in the top schematic as the B portion and A portion of the LF353 component respectively.
 An input voltage for Figure 2 was set to ~0.4v through the use of a voltage divider. The resistance of Rf was determined by the resistance of the LDR whereas R1 was fixed to a value of 33K Ohms. As less light reaches the LDR, the resistance of Rf increases, creating a higher gain and vice versa.
 The output of this Op-amp (OUTB in the schematic diagram) is then fed through a secondary Op-amp (OUTA) of the LF353 acting as a 50Hz notch filter. This was used to reduce noise in order to more easily observe a pulse.
 
