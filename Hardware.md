@@ -14,20 +14,17 @@ The output of this Op-amp (Output B) is then fed through a secondary Op-amp of t
 
 ## PCB Design
 
-The following three images shows the locations of the components and how they are connected on the PCB.
-
-![Top Layer](http://imgur.com/0Ly4ctR.png)  
-Top Layer of the PCB
-
-![Bot Layer](http://i.imgur.com/MuibIw0.png)  
-Bottom Layer of the PCB
+The following images show the board layout of the PCB as seen with EAGLE and the PCB used with the Raspberry Pi.  
 
 
+<img src="https://imgur.com/yiZJlA6.png" alt="Top & Bottom Layer combined" width="220" height="388">  
 
-![Top & Bottom Layer combined](http://imgur.com/yiZJlA6.png)  
-Top & Bottom Layer Combined
+Top & Bottom Layer Combined  
 
 
+<img src="https://i.imgur.com/1NsXj88.jpg" alt="Picture of the PCB used" width="250" height="330">  
+
+Picture of the PCB used  
 
 ## List of Components
 
