@@ -7,9 +7,30 @@ Below is a schematic of the PCB created using EAGLE. the GPIO pins for the raspb
 ![PCB Schematic](http://imgur.com/ZyknJ3K.png)  
 
 As seen by the schematic, the 3.3v output was used to supply any component(s) which require a voltage source.
-The moisture and temperature sensor were created through the use of two voltage dividers with their respective output voltages linked into separate channels of the ADC.  
-The pulse sensor, on the other hand, makes use of the LF353 - a component which consists of two Op-amps. One makes use of the varying resistance which the LDR generates through exposure of light to change the gain of the amplifier in a non-inverting configuration. An input voltage for this Op-amp was set to ~0.4v through the use of a voltage divider.
-The output of this Op-amp (Output B) is then fed through a secondary Op-amp of the LF353 acting as a 50Hz notch filter. This was used to reduce noise in order to more easily observe a pulse.
+The moisture and temperature sensor were both created through the use of two voltage dividers with their respective output voltages linked into separate channels of the ADC, shown in Figure 1.
+
+<img src="http://i.imgur.com/WI3jaze.png" alt="Voltage Divider">  
+
+Figure 1 - Voltage Divider  
+
+From the above figure, it is clear that the voltage output is dependant on the resistance of R2. In the case of both the temperature and moisture sensor, this resistance value changes depending on temperature of the thermistor and conductance between the two probes respectively.  
+The thermistor used had a resistance value of 33k Ohms at 25 degrees celsius. For this reason, a value of 33K Ohm was chosen for R1 for it's voltage divider circuit. From the datasheet of the thermistor, a relationship was found between temperature and resistance of the thermistor in order to be used in the software to accurately display the temperature.  
+
+The pulse sensor, on the other hand, makes use of the LF353 - a component which consists of two Op-amps. One makes use of the varying resistance which the LDR generates through exposure of light to change the gain of the amplifier in a non-inverting configuration. Figures 2 and 3 show the two configurations - Figure 2 showing how the LDR affects the gain and Figure 3 demonstrating the circuit used to filter out 50Hz.  
+
+
+<img src="http://i.imgur.com/OtPb0wh.pngg" alt="Non-Inverting Op-amp">  
+
+Figure 2 - Non-Inverting Amplifier
+
+<img src="http://i.imgur.com/ZVcCYsX.png" alt="Notch Filter">  
+
+Figure 3 - 50Hz Notch Filter using a non-Inverting Op-amp configuration
+
+
+Both Figure 2 and Figure 3 are illustrated in the top schematic as the B portion and A portion of the LF353 component.
+An input voltage for Figure 2 was set to ~0.4v through the use of a voltage divider. The resistance of Rf was determined by the resistance of the LDR whereas R1 was fixed to a value of 33K Ohms. As less light reaches the LDR, the resistance of Rf increases, creating a higher gain and vice versa.
+The output of this Op-amp (OUTB in the schematic diagram) is then fed through a secondary Op-amp (OUTA) of the LF353 acting as a 50Hz notch filter. This was used to reduce noise in order to more easily observe a pulse.
 
 
 ## PCB Design
