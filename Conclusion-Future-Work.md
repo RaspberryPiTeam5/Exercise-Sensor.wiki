@@ -4,8 +4,14 @@ The purpose of this project was to provide a real-time embedded system that runs
 
 # Future Work
 
-The project does require some improvements in order for it to perform better. Firstly, the pulse sensor does not seem to work very well, it detects some heart beats but not all. Therefore, the hardware should be rethinked in such a way that it provides greater sensitivity. Furthermore, the use of other LED light colours could make a difference because the group initially used a red LED and found it went fully through the finger. Therefore, the LDR would find it hard to detect deviations to the light intensity due to the blood flow. Consequently, the group used a green LED which did go through the finger a lot less, but maybe utilising a blue LED that is intense enough to make it through the finger could be an improvement.
+### Pulse Sensor  
+The pulse sensor needs to be optimised, it does indeed detect heart beats but not all. In order to optimise this, both the hardware and software need some slight modifications. For example, the plotting of the voltage output seems to be slow and therefore miss some heart beats which pass in a matter of milliseconds. Furthermore, perhaps a bandpass filter to eliminate any frequencies below 50Hz would be beneficial. However, a FFT would need to be done to pick out which frequencies need to be attenuated.
+Different LED colours pass through the finger more easily than others. Red LEDs were shown to pass through the finger more readily in comparison to lower wavelength light such as blue LEDs. For this reason, green LEDs were used as they offered sufficient passage of light to be detected by the LDR and reducing its resistance by a reasonable degree. This allowed the obstruction of light by the passing of blood to change the resistance to a noticeable degree.
 
-Secondly, the GUI was created to visualise all the data at the same time but another improvement could be to find a better use for the pushbuttons. Currently, they display normal temperatures or extreme moist conditions, but they could be further utilised to activate/disable the plots of each individual sensor and another pushbutton that activates/disables all at once.
+### GUI  
+The GUI was created to visualise all the data at the same time but another improvement could be to find a better use for the pushbuttons. Currently, they display normal temperatures or extreme moist conditions, but they could be further utilised to activate/disable the plots of each individual sensor and another pushbutton that activates/disables all at once. 
+In addition, presenting the data obtained in a more easily read would be beneficial for the user. A display of the heart rate in addition to a value displayed showing the moisture and temperature would make it a great deal easier to read rather than reading from the displayed graphs.  
 
-Finally, the project could be extended further to monitor other areas related to exercise. For example, the project could make use of the remaining 5 input channels of the mcp3008 and be used to create weight scales. This would help the user of the system to see how their weight is changing after doing their exercises.
+
+### Further Modifications  
+The project could be extended further to monitor other areas related to exercise. For example, the project could make use of the remaining 5 input channels of the MCP3008 to be used to create weight scales, oxygen output and breathing rate monitoring. This would offer the user more detailed analysis of their exercise regime.
